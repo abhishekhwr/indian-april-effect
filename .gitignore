@@ -1,0 +1,22 @@
+# Data files (regenerable via fetch scripts)
+data/
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# API keys
+alpaca_config.json
