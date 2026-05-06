@@ -259,8 +259,20 @@ def fetch(force: bool = False) -> pd.DataFrame:
     if df is None:
         df = fetch_from_nse_api()
     if df is None:
+        if TICKERS_PARQUET.exists():
+            log.warning(
+                "Both live sources failed — falling back to cached ticker file (%s)",
+                TICKERS_PARQUET,
+            )
+            return pd.read_parquet(TICKERS_PARQUET)
+        elif TICKERS_CSV.exists():
+            log.warning(
+                "Both live sources failed — falling back to cached ticker CSV (%s)",
+                TICKERS_CSV,
+            )
+            return pd.read_csv(TICKERS_CSV)
         raise RuntimeError(
-            "Both niftyindices.com and NSE API failed. "
+            "Both niftyindices.com and NSE API failed, and no local cache exists. "
             "Check your internet connection or try again later."
         )
 

@@ -1,0 +1,161 @@
+FY26 APRIL EFFECT BACKTEST — SCREENER CANDIDATES vs UNIVERSE
+Generated: 2026-05-06
+Price data through: 2026-05-05
+======================================================================
+
+METHODOLOGY
+----------------------------------------
+Returns are close-to-close. Entry = last close before April 1 (Mar 31
+or prior trading day). H1 exit = last close on or before Apr 15. H2
+exit = last close of April (Apr 30). Benchmark = Nifty 50 (^NSEI).
+
+BENCHMARK (Nifty 50)
+----------------------------------------
+  Apr 1-15  : +8.51%
+  Apr 16-30 : -0.96%
+  Full April: +7.46%
+
+======================================================================
+SCREENER CANDIDATES — ALL (equal-weight portfolio)
+======================================================================
+  N = 45
+  Window                  Mean    Median    Hit%   t-stat    p-val
+  ------------------------------------------------------------
+  Apr 1-15             +19.21%   +18.43%  100.0%   +12.52   <0.001
+  Apr 16-30             +3.45%    +3.72%   60.0%    +2.83    0.007
+  Full April           +23.10%   +19.94%  100.0%   +12.96   <0.001
+
+  vs Nifty 50 (excess)
+    Apr 1-15          excess mean  +10.71%  median   +9.92%  hit 88.9%
+    Apr 16-30         excess mean   +4.41%  median   +4.68%  hit 64.4%
+    Full April        excess mean  +15.64%  median  +12.48%  hit 95.6%
+
+======================================================================
+SCREENER D1 — WORST LOSERS (screener decile 1)
+======================================================================
+  N = 38
+  Window                  Mean    Median    Hit%   t-stat    p-val
+  ------------------------------------------------------------
+  Apr 1-15             +20.14%   +18.81%  100.0%   +11.52   <0.001
+  Apr 16-30             +3.65%    +3.94%   63.2%    +2.64    0.012
+  Full April           +24.25%   +20.89%  100.0%   +12.28   <0.001
+
+  vs Nifty 50 (excess)
+    Apr 1-15          excess mean  +11.63%  median  +10.31%  hit 92.1%
+    Apr 16-30         excess mean   +4.62%  median   +4.91%  hit 65.8%
+    Full April        excess mean  +16.79%  median  +13.43%  hit 97.4%
+
+======================================================================
+SCREENER D2 (screener decile 2)
+======================================================================
+  N = 7
+  Window                  Mean    Median    Hit%   t-stat    p-val
+  ------------------------------------------------------------
+  Apr 1-15             +14.18%   +14.08%  100.0%    +7.53   <0.001
+  Apr 16-30             +2.35%    -0.64%   42.9%    +0.97    0.368
+  Full April           +16.86%   +15.01%  100.0%    +4.98    0.003
+
+  vs Nifty 50 (excess)
+    Apr 1-15          excess mean   +5.67%  median   +5.57%  hit 71.4%
+    Apr 16-30         excess mean   +3.32%  median   +0.33%  hit 57.1%
+    Full April        excess mean   +9.40%  median   +7.55%  hit 85.7%
+
+======================================================================
+UNIVERSE DECILE 1 — Full Nifty 500 bottom decile by FY26 prior return
+======================================================================
+  N = 50
+  Window                  Mean    Median    Hit%   t-stat    p-val
+  ------------------------------------------------------------
+  Apr 1-15             +19.07%   +17.97%  100.0%   +12.86   <0.001
+  Apr 16-30             +3.68%    +3.36%   62.0%    +3.12    0.003
+  Full April           +23.29%   +20.75%  100.0%   +12.69   <0.001
+
+  vs Nifty 50 (excess)
+    Apr 1-15          excess mean  +10.56%  median   +9.46%  hit 88.0%
+    Apr 16-30         excess mean   +4.64%  median   +4.33%  hit 68.0%
+    Full April        excess mean  +15.83%  median  +13.29%  hit 94.0%
+
+======================================================================
+UNIVERSE DECILE 2 — Full Nifty 500 second-worst decile
+======================================================================
+  N = 50
+  Window                  Mean    Median    Hit%   t-stat    p-val
+  ------------------------------------------------------------
+  Apr 1-15             +13.11%   +14.35%   92.0%   +12.22   <0.001
+  Apr 16-30             +3.77%    +1.94%   72.0%    +3.66   <0.001
+  Full April           +17.55%   +15.97%   92.0%    +9.22   <0.001
+
+  vs Nifty 50 (excess)
+    Apr 1-15          excess mean   +4.60%  median   +5.84%  hit 76.0%
+    Apr 16-30         excess mean   +4.74%  median   +2.90%  hit 78.0%
+    Full April        excess mean  +10.09%  median   +8.50%  hit 78.0%
+
+======================================================================
+UNIVERSE DECILE 10 — Full Nifty 500 best performers (prior year)
+======================================================================
+  N = 50
+  Window                  Mean    Median    Hit%   t-stat    p-val
+  ------------------------------------------------------------
+  Apr 1-15             +12.47%   +13.77%   96.0%   +13.71   <0.001
+  Apr 16-30             +1.94%    +3.83%   64.0%    +1.10    0.278
+  Full April           +14.52%   +16.30%   98.0%    +6.92   <0.001
+
+  vs Nifty 50 (excess)
+    Apr 1-15          excess mean   +3.97%  median   +5.27%  hit 80.0%
+    Apr 16-30         excess mean   +2.91%  median   +4.79%  hit 68.0%
+    Full April        excess mean   +7.06%  median   +8.84%  hit 74.0%
+
+======================================================================
+FULL UNIVERSE — All Nifty 500 stocks
+======================================================================
+  N = 499
+  Window                  Mean    Median    Hit%   t-stat    p-val
+  ------------------------------------------------------------
+  Apr 1-15             +12.82%   +12.47%   96.0%   +34.32   <0.001
+  Apr 16-30             +2.65%    +1.93%   65.3%    +7.72   <0.001
+  Full April           +15.84%   +14.55%   94.6%   +28.12   <0.001
+
+  vs Nifty 50 (excess)
+    Apr 1-15          excess mean   +4.32%  median   +3.96%  hit 69.9%
+    Apr 16-30         excess mean   +3.62%  median   +2.90%  hit 69.9%
+    Full April        excess mean   +8.38%  median   +7.09%  hit 74.5%
+
+======================================================================
+TOP 5 SCREENER CANDIDATES BY FULL APRIL RETURN
+======================================================================
+  OLAELEC       prior  -53.2%  Apr  +60.35%  excess  +52.89%  Ola Electric Mobility Ltd.
+  COHANCE       prior  -71.8%  Apr  +60.31%  excess  +52.85%  Cohance Lifesciences Ltd.
+  RPOWER        prior  -46.1%  Apr  +40.52%  excess  +33.06%  Reliance Power Ltd.
+  SAPPHIRE      prior  -45.5%  Apr  +36.69%  excess  +29.23%  Sapphire Foods India Ltd.
+  FIVESTAR      prior  -49.5%  Apr  +35.87%  excess  +28.41%  Five-Star Business Finance Ltd
+
+======================================================================
+BOTTOM 5 SCREENER CANDIDATES BY FULL APRIL RETURN
+======================================================================
+  TCS           prior  -30.4%  Apr   +4.88%  excess   -2.59%  Tata Consultancy Services Ltd.
+  HEXT          prior  -36.4%  Apr   +5.33%  excess   -2.13%  Hexaware Technologies Ltd.
+  TEJASNET      prior  -44.7%  Apr   +7.48%  excess   +0.02%  Tejas Networks Ltd.
+  IEX           prior  -30.4%  Apr   +9.10%  excess   +1.64%  Indian Energy Exchange Ltd.
+  JUBLFOOD      prior  -31.6%  Apr  +10.25%  excess   +2.79%  Jubilant Foodworks Ltd.
+
+======================================================================
+NARRATIVE SUMMARY
+======================================================================
+
+Screener candidates (n=45) delivered a mean full-April
+return of +23.10% vs Nifty 50 at +7.46%, implying a
+mean excess return of +15.64% (outperformed the benchmark).
+
+Universe Decile 1 (n=50) mean full-April return: +23.29% (excess +15.83%).
+Universe Decile 10 (n=50) mean full-April return: +14.52%.
+
+April Effect verdict: PRESENT — Decile 1 outperformed Decile 10 in April 2026.
+  D1 vs D10 spread: +8.77pp
+  D1 excess return p-value (vs 0): <0.001
+
+Note: April 2026 coincides with elevated global uncertainty (US tariff
+escalation, FII outflows). Interpret results in this macro context.
+
+======================================================================
+Outputs: fy26_backtest.csv, fy26_backtest_report.txt
+======================================================================
