@@ -27,6 +27,24 @@ Mean-reversion worked after high-dispersion or correction years (FY22, FY25). In
 **4. The actionable window is Apr 1–15.**
 The first two weeks of April show the most consistent loser bounce. Holding through full April dilutes the edge as momentum reasserts itself.
 
+## FY26 Out-of-Sample Backtest (April 2026)
+
+The screener was built on March 22, 2026, during the Iran–Israel war selloff that hammered Indian equities through February and March. The thesis: FY26's high-dispersion, panic-driven selling resembled FY22 and FY25 — the two years where mean-reversion worked historically.
+
+**Result: the April Effect was strongly present in FY26.**
+
+| Group | Full April Return | Excess vs Nifty 50 | Hit Rate |
+|-------|------------------:|-------------------:|---------:|
+| Screener candidates (n=45) | +23.10% | +15.64% | 100% |
+| Screener D1 only (n=38) | +24.25% | +16.79% | 100% |
+| Universe Decile 1 (n=50) | +23.29% | +15.83% | 100% |
+| Universe Decile 10 (n=50) | +14.52% | +7.06% | 98% |
+| Nifty 50 benchmark | +7.46% | — | — |
+
+The D1 vs D10 spread was +8.77 percentage points (p < 0.001). Every single screener candidate posted a positive return in April. The top performers — Ola Electric (+60%), Cohance (+60%), Reliance Power (+41%) — showed the sharpest reversals, consistent with the tax-loss harvesting snap-back thesis.
+
+FY26 confirms the regime-dependence finding: the April Effect works after high-dispersion, correction-heavy years (now 3 out of 3 such setups: FY22, FY25, FY26), and doesn't work in trending bull markets (FY21, FY23, FY24). The pattern is not a calendar trade — it's a conditional bet on the market regime.
+
 ## Data & Methodology
 
 | Parameter | Value |
